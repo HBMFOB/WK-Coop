@@ -12,9 +12,9 @@ An unofficial mod that turns White Knuckle into a co-op game for 2–4 players.
 
 Tested on the game build with Unity 6000.3.28f1. A game update may break the mod.
 
-Mod version 0.4.14 is for the game version after the second December 18, 2026 update (the evening one). It does not work on older game versions, and 0.4.13 and earlier run with errors on the new one.
+Mod version 0.4.14 is for the December 18, 2026 game version. Two updates came out that day, and on December 19 the developers rolled back the second (evening) one; 0.4.14 works on both versions. It does not work on game versions before December 18.
 
-The 0.4.14 installer was updated on December 19: the non-host no longer dies from the mass when the host moves on (past the shutter at the start of the Nest and in the Core). If you installed 0.4.14 earlier, download and install it again. The new one is compatible with the earlier 0.4.14: the fix on the host protects everyone, on a non-host it protects that player.
+The 0.4.14 installer was updated on December 19: the non-host no longer dies from the mass when the host moves on (past the shutter at the start of the Nest and in the Core), and after the game rollback the mod log no longer shows a stray "[тест-свет] несовместимо" error. If you installed 0.4.14 earlier, download and install it again. The new one is compatible with the earlier 0.4.14: the fix on the host protects everyone, on a non-host it protects that player.
 
 ## Installation
 
