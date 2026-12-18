@@ -12,13 +12,13 @@ An unofficial mod that turns White Knuckle into a co-op game for 2–4 players.
 
 Tested on the game build with Unity 6000.3.28f1. A game update may break the mod.
 
-Mod version 0.4.13 is for the game version after the December 18, 2026 update. It does not work on older game versions, and 0.4.12 and earlier do not work correctly on the new one: players' worlds can differ.
+Mod version 0.4.14 is for the game version after the second December 18, 2026 update (the evening one). It does not work on older game versions, and 0.4.13 and earlier run with errors on the new one.
 
 ## Installation
 
 Every player needs to do this:
 
-1. Download [WKCoop-Setup-0.4.13.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.13.exe).
+1. Download [WKCoop-Setup-0.4.14.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.14.exe).
 2. Run it and press Install. The installer finds the game in your Steam libraries and installs the mod together with BepInEx 5.4.23.6. If the game is not found, choose its folder manually.
 
 The file is not signed, so Windows SmartScreen may warn about an unknown publisher. If it does, press More info → Run anyway.
