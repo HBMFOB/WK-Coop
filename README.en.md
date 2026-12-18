@@ -10,15 +10,15 @@ An unofficial mod that turns White Knuckle into a co-op game for 2–4 players.
 - Windows 10 or 11
 - The same game and mod versions for all players, otherwise the host refuses the connection.
 
-Tested on the game build with Unity 6000.3.9f1. A game update may break the mod.
+Tested on the game build with Unity 6000.3.28f1. A game update may break the mod.
 
-Mod version 0.4.12 is for the game version with the Core location (the November 2026 update). It does not work on older game versions, and mod 0.4.11 and earlier do not work on the new one.
+Mod version 0.4.13 is for the game version after the December 18, 2026 update. It does not work on older game versions, and 0.4.12 and earlier do not work correctly on the new one: players' worlds can differ.
 
 ## Installation
 
 Every player needs to do this:
 
-1. Download [WKCoop-Setup-0.4.12.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.12.exe).
+1. Download [WKCoop-Setup-0.4.13.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.13.exe).
 2. Run it and press Install. The installer finds the game in your Steam libraries and installs the mod together with BepInEx 5.4.23.6. If the game is not found, choose its folder manually.
 
 The file is not signed, so Windows SmartScreen may warn about an unknown publisher. If it does, press More info → Run anyway.
@@ -99,13 +99,8 @@ Launch options (Steam → Properties → Launch Options):
 
 ## Known limitations
 
-- The Parasite event is still being tested, and so are the challenges other than Roach Run.
-- Items are not always picked up and dropped from the inventory correctly by other players, so they can be duplicated, or accidentally sold to the roach or ground up. This will not stop your progress and all items work, but it can spoil a run.
-- Switching the shutters in the Nest kills the second player.
-- In Body Cavity, key-locked doors get out of sync.
 - Other players do not see the amalgamator at work.
-- If a player dies near the core, the game does not treat the floor in the finale as "safe" and does not respawn the dead.
-- The Core location from the new game update has only been tested in parts with the mod; nobody has played through it as two yet.
+- In the Core, monsters lose aggro and damage to the non-host player does not go through.
 
 If something does not work, check `BepInEx\LogOutput.log`: mod errors are written there.
 
@@ -118,3 +113,7 @@ We have barely tested connection methods other than Steam, and we have not teste
 The mod is distributed under the MIT License, see [LICENSE](LICENSE). The installer contains BepInEx and other third-party components, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 The mod is not affiliated with the developers of White Knuckle. All rights to the game belong to their respective owners.
+
+## Support
+Not on a whim of our own, but at users' request, we have set up DonationAlerts for donations. Development is more of a hobby, but since there are people who want to support it, we see no problem with that.
+https://dalink.to/whuckle_coop
