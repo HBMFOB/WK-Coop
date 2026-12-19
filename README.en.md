@@ -12,15 +12,15 @@ An unofficial mod that turns White Knuckle into a co-op game for 2–4 players.
 
 Tested on the game build with Unity 6000.3.28f1. A game update may break the mod.
 
-Mod version 0.4.14 is for the December 18, 2026 game version. Two updates came out that day, and on December 19 the developers rolled back the second (evening) one; 0.4.14 works on both versions. It does not work on game versions before December 18.
+Mod version 0.4.15 is for the December 18, 2026 game version. Two updates came out that day, and on December 19 the developers rolled back the second (evening) one; 0.4.15 works on both versions. It does not work on game versions before December 18.
 
-The 0.4.14 installer was updated on December 19: the non-host no longer dies from the mass when the host moves on (past the shutter at the start of the Nest and in the Core), and after the game rollback the mod log no longer shows a stray "[тест-свет] несовместимо" error. If you installed 0.4.14 earlier, download and install it again. The new one is compatible with the earlier 0.4.14: the fix on the host protects everyone, on a non-host it protects that player.
+In 0.4.15 the big turret in the Core damages the non-host, and a thrown woolly roach no longer turns into two. If the host's woolly roach jumps at the non-host, it climbs into their bag as in single player instead of hitting them until they die. In the bag the roach eats food and bites, as in single player: feed it or throw it away. Version 0.4.15 is not compatible with 0.4.14, so every player needs to update.
 
 ## Installation
 
 Every player needs to do this:
 
-1. Download [WKCoop-Setup-0.4.14.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.14.exe).
+1. Download [WKCoop-Setup-0.4.15.exe](https://github.com/HBMFOB/WK-Coop/raw/main/WKCoop-Setup-0.4.15.exe).
 2. Run it and press Install. The installer finds the game in your Steam libraries and installs the mod together with BepInEx 5.4.23.6. If the game is not found, choose its folder manually.
 
 The file is not signed, so Windows SmartScreen may warn about an unknown publisher. If it does, press More info → Run anyway.
